@@ -1,0 +1,33 @@
+{
+  "constant": "C_88b",
+  "description": "Exponent for bounded gaps between many primes: limsup_{m->inf} (log H_m) / m",
+  "live_record_bound": {
+    "num": 38075,
+    "den": 10000
+  },
+  "certified_bound": {
+    "num": 380723573,
+    "den": 100000000
+  },
+  "parameters": {
+    "omega": {
+      "num": 999999921,
+      "den": 79000000000
+    },
+    "delta": {
+      "num": 1,
+      "den": 1000000000000000
+    },
+    "t1_pad_deltas": 100,
+    "a_pad_deltas": 100,
+    "sigma3_pad_deltas": 100,
+    "claimed_lemma21_mult": 4,
+    "claimed_lemma22_mult": 20
+  },
+  "references": [
+    "Stadlmann (2025), Advances in Mathematics 468, Paper No. 110190 (arXiv:2309.00425), Proposition 1 and Section 4",
+    "Baker and Irving (2017), Mathematische Zeitschrift 286, 821-841 (arXiv:1505.01815), Lemmas 1 and 5",
+    "Polymath (2014), Research in the Mathematical Sciences 1, Art. 12 (arXiv:1407.4897), Theorem 2.8(v)",
+    "Baker and Weingartner (2014), Lemma 14 (as applied in Stadlmann Lemma 19)"
+  ]
+}
